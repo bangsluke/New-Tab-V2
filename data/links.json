@@ -986,6 +986,17 @@
   },
   {
     "order": 4,
+    "name": "Group Page (V2)",
+    "url": "https://group-page-v2.netlify.app/",
+    "category": "Tits",
+    "logo": "https://group-page-v2.netlify.app/icons/icon-192.png",
+    "projectLink": "",
+    "umamiId": null,
+    "umamiDashboardUrl": null,
+    "tags": []
+  },
+  {
+    "order": 4,
     "name": "Neo4j Aura",
     "url": "https://console.neo4j.io/tools/query",
     "category": "Coding/Hosting/DB",
@@ -1001,6 +1012,17 @@
     "url": "https://bangsluke-meme-generator.netlify.app/",
     "category": "React Learning",
     "logo": "https://react.dev/favicon.ico",
+    "projectLink": "",
+    "umamiId": null,
+    "umamiDashboardUrl": null,
+    "tags": []
+  },
+  {
+    "order": 4,
+    "name": "Portugolf 2.0",
+    "url": "https://portugolf-2.netlify.app/",
+    "category": "Golf",
+    "logo": "https://portugolf-2.netlify.app/icon-192.png",
     "projectLink": "",
     "umamiId": null,
     "umamiDashboardUrl": null,
