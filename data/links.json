@@ -963,6 +963,21 @@
     ]
   },
   {
+    "order": 3,
+    "name": "Life Log",
+    "url": "https://bangsluke-life-log.netlify.app/",
+    "category": "SoL",
+    "logo": "https://bangsluke-life-log.netlify.app/icon-192.png",
+    "projectLink": "",
+    "umamiId": null,
+    "umamiDashboardUrl": null,
+    "tags": [
+      "Health",
+      "Gym",
+      "Golf"
+    ]
+  },
+  {
     "order": 4,
     "name": "Old Dorkinians Stats Website (V2)",
     "url": "https://dorkinians-stats-site.netlify.app",
